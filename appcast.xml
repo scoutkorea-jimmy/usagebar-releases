@@ -4,34 +4,38 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Quotly</title>
         <item>
-            <title>1.027.002</title>
-            <pubDate>Sat, 21 Nov 2026 17:55:29 +0900</pubDate>
-            <sparkle:version>300</sparkle:version>
-            <sparkle:shortVersionString>1.027.002</sparkle:shortVersionString>
+            <title>1.027.003</title>
+            <pubDate>Tue, 24 Nov 2026 02:20:04 +0900</pubDate>
+            <sparkle:version>302</sparkle:version>
+            <sparkle:shortVersionString>1.027.003</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Quotly V1.027.002
+            <description sparkle:format="markdown"><![CDATA[# Quotly V1.027.003
 
-하단 **기록** 탭에서 ChatGPT Codex와 Claude의 사용량 이력을 바로 확인할 수 있습니다.
+메뉴바와 모니터링 화면에서 CPU 사용률 옆에 열 상태 경고를 표시합니다.
 
-- **추이 기간 선택** — 화면에 표시되는 **6시간 · 24시간 · 7일 · 30일** 버튼 중 하나를 고르면 차트에 해당 기간이 적용됩니다. **선택한 기록 CSV 저장…**은 같은 기간에 실제로 저장된 관측값을 내보냅니다.
-- **작업 시간 기능 종료** — 하단 **작업 시간** 대신 **기록**을 바로 열 수 있습니다. 이전 버전이 저장한 작업 기록 파일은 Mac에 남습니다.
+- **높음** — 주황색 경고를 표시합니다.
+- **위험** — 빨간색 경고와 함께 CPU 제목과 사용률을 빨간색으로 강조합니다.
+
+macOS가 보고하는 시스템 열 상태를 사용합니다. 평소에는 CPU 열 경고를 표시하지 않습니다.
 
 Apple Silicon Mac · macOS 13 이상 · 한국어 / English
 
 ## English
 
-Open **History** from the bottom navigation to view usage records for ChatGPT Codex and Claude.
+The menu bar and monitoring views now show thermal warnings alongside CPU usage.
 
-- **Trend time range** — Choose **6 hours · 24 hours · 7 days · 30 days** from the visible controls. The chart uses the chosen range, and **Export selected history as CSV…** exports the observations saved within it.
-- **Work Time retired** — The bottom navigation opens **History** in its place. Existing work-log files stay on your Mac.
+- **High** — An orange warning appears.
+- **Critical** — The warning, CPU label, and usage percentage are red.
+
+Quotly uses the system thermal state reported by macOS. The CPU thermal warning stays hidden during normal operation.
 
 Requires Apple Silicon and macOS 13 or later.
 ]]></description>
-            <enclosure url="https://github.com/scoutkorea-jimmy/usagebar-releases/releases/download/v1.027.002/Quotly-V1.027.002.zip" length="5549733" type="application/octet-stream" sparkle:edSignature="9ZCqQQKLMxQYDx/Sx4vgEDzTR1P9/+QMn3B13XmTIh6NizFpXlycUQPcNMrLuj8o259gHJBL8Vwd2j0ee5+5BA=="></enclosure>
+            <enclosure url="https://github.com/scoutkorea-jimmy/usagebar-releases/releases/download/v1.027.003/Quotly-V1.027.003.zip" length="5563041" type="application/octet-stream" sparkle:edSignature="Q6JOb2K45Jeau5ZgIgsgzdO0EbqUXGhm6aGog8EX7wzIBssDPax59Q//0X7Hvmw1Yd05M47ijDlYYu5P6gyEAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: EYGmcb6H1H+Lz649q8zNtfDKNV4dTHF6HGTdrSUXiUAQ+i67iGDKd/JAt3fkX9H4+AO72lfkvd0U1pshVBzbDw==
-length: 2387
+edSignature: FF/LfnJ0hv+K8J4pWxPp9jlakGrRTX54goEnLqmEDe8HIwGzRFY8m3WeV2GmcLd5yC+IxIg0EL6+ReELCQOCAQ==
+length: 2067
 -->

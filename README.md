@@ -2,15 +2,15 @@
 
 **AI 사용량과 Mac 상태를 메뉴바에서 한눈에.**
 
-[Quotly V1.027.002 다운로드](https://github.com/scoutkorea-jimmy/usagebar-releases/releases/latest) · [짧은 주소](https://jimmypark.net/quotly) · [후원하기](https://www.paypal.com/ncp/payment/55YEQS4N76GH6)
+[Quotly V1.027.003 다운로드](https://github.com/scoutkorea-jimmy/usagebar-releases/releases/latest) · [짧은 주소](https://jimmypark.net/quotly) · [후원하기](https://www.paypal.com/ncp/payment/55YEQS4N76GH6)
 
 Apple Silicon Mac · macOS 13 이상 · 한국어 / English
 
-**V1.027.002 — 하단 기록 탭과 조회 기간 선택**  
-하단 **기록 → 추이**에서 **6시간 · 24시간 · 7일 · 30일**을 바로 고릅니다. 차트와 CSV 내보내기에 같은 기간이 적용됩니다. 작업 시간 기능은 종료했으며, 기존 작업 기록 파일은 Mac에 보존됩니다.
+**V1.027.003 — CPU 열 상태 경고**  
+메뉴바와 모니터링 화면의 CPU 항목에서 macOS 열 상태를 확인할 수 있습니다. 열 상태가 높으면 주황색 경고를 표시하고, 위험 단계에서는 경고와 함께 CPU 제목과 사용률을 빨간색으로 강조합니다.
 
-**V1.027.002 — History tab and visible time ranges**  
-Open **History → Trend** from the bottom navigation to choose **6 hours · 24 hours · 7 days · 30 days**. The chart and CSV export use the same selected range. Work Time has been removed, and existing work-log files are kept on your Mac.
+**V1.027.003 — CPU thermal warnings**  
+CPU indicators in the menu bar and monitoring views now flag high and critical macOS thermal states. High shows an orange warning. At critical, the warning, CPU label, and usage percentage are red.
 
 상단 **톱니바퀴 설정 버튼**에서 메뉴바 표시 항목·갱신·알림·계정을 관리합니다. 하단에서 **현황·모니터링·기록**을 엽니다.
 
@@ -54,7 +54,7 @@ Open **History → Trend** from the bottom navigation to choose **6 hours · 24 
 
 ## 설치와 계정 연결
 
-1. 위 다운로드 링크에서 **Quotly-V1.027.002.zip**을 받습니다.
+1. 위 다운로드 링크에서 **Quotly-V1.027.003.zip**을 받습니다.
 2. 압축을 풀고 **Quotly.app**을 응용 프로그램 폴더로 옮깁니다.
 3. 앱의 **설정 → 계정**에서 본인의 계정을 연결합니다.
 
@@ -66,11 +66,11 @@ ChatGPT 항목은 **Codex 구독 한도**이며, 일반 ChatGPT 대화의 메시
 
 이 앱은 현재 로컬 ad-hoc 서명을 사용하며 Apple Developer ID 서명·공증은 적용되지 않았습니다. macOS의 보안 정책에 따라 실행이 제한될 수 있습니다. Intel Mac은 현재 배포 대상이 아닙니다.
 
-이후 업데이트는 앱에서 확인하거나 자동으로 받을 수 있습니다. `.delta`는 기존 버전용 부분 업데이트 파일이므로 직접 설치할 필요가 없습니다. 버전은 **Va.bbb.ccc** 형식입니다. `a`는 제작자가 직접 결정하는 큰 버전, `bbb`는 주요 기능 추가, `ccc`는 버그 수정입니다. 이번 버전은 **V1.027.002**입니다. 업데이트는 중간 버전을 설치할 필요 없이 최신 버전으로 바로 이동합니다.
+이후 업데이트는 앱에서 확인하거나 자동으로 받을 수 있습니다. `.delta`는 기존 버전용 부분 업데이트 파일이므로 직접 설치할 필요가 없습니다. 버전은 **Va.bbb.ccc** 형식입니다. `a`는 제작자가 직접 결정하는 큰 버전, `bbb`는 주요 기능 추가, `ccc`는 버그 수정입니다. 이번 버전은 **V1.027.003**입니다. 업데이트는 중간 버전을 설치할 필요 없이 최신 버전으로 바로 이동합니다.
 
-## 이번 버전의 확인 범위
+## CPU 열 상태 경고
 
-격리 시험으로 한영 화면의 기간 선택, 차트와 CSV의 동일한 기간 적용, 기존 작업 기록 파일 보존을 확인했습니다.
+높음과 위험 단계는 macOS가 보고하는 시스템 열 상태를 기준으로 표시합니다. 평소에는 CPU 항목에 열 경고를 표시하지 않습니다.
 
 ## 로그인 보안
 
@@ -112,13 +112,11 @@ Use **Filters** under **History** to choose the service and quota window. The ti
 
 When comparing with the service website, refresh both views and match the account, quota window and used/remaining mode. For example, 5% remaining equals 95% used. Refresh timing can temporarily differ.
 
-Download **Quotly-V1.027.002.zip** from [the latest release](https://github.com/scoutkorea-jimmy/usagebar-releases/releases/latest), move Quotly.app to Applications, then connect your own accounts. Regular ChatGPT conversation message counts are not supported. For Codex usage, Quotly accepts Codex bundled with the current ChatGPT desktop app or an existing native helper with a valid OpenAI signature. Unsigned wrappers and modified helpers are not executed. The connection screen shows the detected helper. If none is found, install the current ChatGPT desktop app in Applications, select Check installation, then sign in. A separate CLI is not required when the app bundles Codex; older chat-only apps and web sign-in alone are insufficient. Claude needs neither a CLI nor a separate app: sign in through Quotly’s Claude window. Public service-status checks need no account.
+Download **Quotly-V1.027.003.zip** from [the latest release](https://github.com/scoutkorea-jimmy/usagebar-releases/releases/latest), move Quotly.app to Applications, then connect your own accounts. Regular ChatGPT conversation message counts are not supported. For Codex usage, Quotly accepts Codex bundled with the current ChatGPT desktop app or an existing native helper with a valid OpenAI signature. Unsigned wrappers and modified helpers are not executed. The connection screen shows the detected helper. If none is found, install the current ChatGPT desktop app in Applications, select Check installation, then sign in. A separate CLI is not required when the app bundles Codex; older chat-only apps and web sign-in alone are insufficient. Claude needs neither a CLI nor a separate app: sign in through Quotly’s Claude window. Public service-status checks need no account.
 
 The current build is ad-hoc signed, not Apple Developer ID signed or notarized. In-app updates use HTTPS and Ed25519 signatures for the feed and payloads. Updates jump directly to the latest version. The release count is shown when available. If installation is ready and restart is waiting for an activity such as account sign-in or a settings transfer, the app shows the reason. Version format: Va.bbb.ccc (owner-controlled major / feature / fix). Optional `.delta` files are for automatic updates, not manual installation.
 
 Claude sign-in windows accept only designated HTTPS Claude, Google and Apple hosts and show the current host in the native title. Unknown enterprise SSO providers are currently blocked. Codex helpers require a valid OpenAI signature; usage requests pin the official ChatGPT base URL without changing your Codex config. History and status files use owner-only permissions. Quotly does not collect passwords directly; Claude sessions persist in this Mac's WebKit store and Codex manages its own credentials. This does not guarantee protection against malware running as your OS user or a compromised Mac.
-
-Isolated tests covered the time-range controls in Korean and English, matching chart and CSV ranges, and preservation of the existing work-log files.
 
 Feedback: **scoutkorea@kakao.com**. App management settings include a prominent PayPal support button and an email-composer button. Support is optional; feedback is never sent automatically.
 
@@ -199,6 +197,8 @@ Quotly source remains private. Third-party components retain their own licenses:
 
 <details>
 <summary>이전 주요 업데이트 / Earlier release highlights</summary>
+
+V1.027.002: 하단 기록 탭과 6시간·24시간·7일·30일 조회 기간 선택을 추가했습니다. / Added a bottom History tab and 6-hour, 24-hour, 7-day and 30-day ranges.
 
 V1.027.001: Quotly에서 Antigravity 사용량 연동을 제거했습니다. / Removed the Antigravity usage integration from Quotly.
 
