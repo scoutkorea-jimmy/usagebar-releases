@@ -4,38 +4,43 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Quotly</title>
         <item>
-            <title>1.027.003</title>
-            <pubDate>Tue, 24 Nov 2026 02:20:04 +0900</pubDate>
-            <sparkle:version>302</sparkle:version>
-            <sparkle:shortVersionString>1.027.003</sparkle:shortVersionString>
+            <title>1.028.000</title>
+            <pubDate>Sat, 26 Dec 2026 21:34:17 +0900</pubDate>
+            <sparkle:version>318</sparkle:version>
+            <sparkle:shortVersionString>1.028.000</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[# Quotly V1.027.003
+            <description sparkle:format="markdown"><![CDATA[# Quotly V1.028.000
 
-메뉴바와 모니터링 화면에서 CPU 사용률 옆에 열 상태 경고를 표시합니다.
+## 화면 전체를 새롭게, 사용량 조회와 기록 저장을 더 안정적으로
 
-- **높음** — 주황색 경고를 표시합니다.
-- **위험** — 빨간색 경고와 함께 CPU 제목과 사용률을 빨간색으로 강조합니다.
+메뉴바부터 현황, 상세 차트, 모니터링 윈도우와 설정까지 전체 화면을 다시 디자인했습니다. 라이트·다크 모드 모두 남은 한도는 크게, 초기화 시각은 그 아래에 표시합니다. 글자 크기와 굵기, 카드 안쪽 여백을 통일해 화면을 옮겨도 같은 위치에서 필요한 정보를 찾을 수 있습니다.
 
-macOS가 보고하는 시스템 열 상태를 사용합니다. 평소에는 CPU 열 경고를 표시하지 않습니다.
+### 한도와 사용 흐름이 한눈에 보입니다
 
-Apple Silicon Mac · macOS 13 이상 · 한국어 / English
+- **현황**에서 Codex 주간 한도와 Claude의 5시간·주간 한도를 나란히 볼 수 있습니다.
+- **Codex**는 초기화 후 같은 시점의 누적 사용률을 비교합니다. 이번 주는 진한 실선, 지난주는 옅은 점선으로 표시합니다.
+- **Claude**는 5시간과 주간 사용률을 한 차트에 표시합니다. 한도가 초기화되면 해당 선이 새로 시작합니다.
+- **메뉴바**는 AI 한도, 간결하게, 시스템 포함 중에서 선택하세요. 저장 공간 목록에서는 손잡이를 끌거나 화살표를 눌러 장치 순서를 바꿀 수 있습니다.
 
-## English
+### 조회와 저장을 더 안정적으로 처리합니다
 
-The menu bar and monitoring views now show thermal warnings alongside CPU usage.
+- 같은 서비스의 자동 갱신이 겹쳐도 같은 시점의 조회를 중복 실행하지 않습니다.
+- 기록 저장과 복구 사본 생성 결과를 구분합니다. 사본만 저장하지 못했다면 이후 저장할 때 다시 시도합니다.
 
-- **High** — An orange warning appears.
-- **Critical** — The warning, CPU label, and usage percentage are red.
+## A redesigned Quotly with more reliable refreshes and history saves
 
-Quotly uses the system thermal state reported by macOS. The CPU thermal warning stays hidden during normal operation.
+The menu bar, overview, charts, monitoring window and settings have a new layout in light and dark modes. Larger quota figures and consistent spacing make reset times and system readings easier to find.
 
-Requires Apple Silicon and macOS 13 or later.
+- See your weekly Codex quota alongside Claude’s five-hour and weekly limits.
+- Compare this week’s Codex usage with last week at the same point after reset. The lighter dashed line shows last week. Claude’s two quotas share a chart and restart independently.
+- Choose AI limits, Compact or With system in the menu bar. Drag a volume or use the arrows to reorder it.
+- Quotly prevents duplicate scheduled checks for the same service. If only the recovery copy fails, Quotly reports that separately and retries it on a later save.
 ]]></description>
-            <enclosure url="https://github.com/scoutkorea-jimmy/usagebar-releases/releases/download/v1.027.003/Quotly-V1.027.003.zip" length="5563041" type="application/octet-stream" sparkle:edSignature="Q6JOb2K45Jeau5ZgIgsgzdO0EbqUXGhm6aGog8EX7wzIBssDPax59Q//0X7Hvmw1Yd05M47ijDlYYu5P6gyEAw=="></enclosure>
+            <enclosure url="https://github.com/scoutkorea-jimmy/usagebar-releases/releases/download/v1.028.000/Quotly-V1.028.000.zip" length="5930668" type="application/octet-stream" sparkle:edSignature="xosz1oHYfpt7vp0/krd1sqRHDfaBs827NP9czk9C4H633mFoXE6vTgcJ6Rdc235EFIw6ZTTTbCaDo9VBF/xGBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FF/LfnJ0hv+K8J4pWxPp9jlakGrRTX54goEnLqmEDe8HIwGzRFY8m3WeV2GmcLd5yC+IxIg0EL6+ReELCQOCAQ==
-length: 2067
+edSignature: IUrMu09oV67SSoqxlZpSAqVcS/W2HIs51IO5mJ2pAY1mNW5LnStV3U7bj/b+bA1nXPlvYL3dyU5Ddx7SqXTiAQ==
+length: 3522
 -->
