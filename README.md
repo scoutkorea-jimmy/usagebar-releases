@@ -6,28 +6,29 @@
 
 Apple Silicon Mac · macOS 13 이상 · 한국어 및 영어
 
-## V1.028.000 · 전체 디자인 개편과 서비스 안정성 개선
+## V1.029.000 · 작업별 한도 사용량과 사용 패턴
 
-**메뉴바부터 상세 차트까지 화면 전체를 다시 디자인했습니다.** 메뉴바를 누르면 Codex 주간 한도와 Claude의 5시간·주간 한도가 나란히 보입니다. 큰 숫자로 잔여량을 읽고, 그 아래에서 각 한도가 언제 초기화되는지 확인할 수 있습니다.
+**현황 → 작업 측정 → 시작**에서 작업 이름을 입력하세요. 종료하면 **기록 → 요약 → 작업**에 경과 시간과 한도별 소모량이 남습니다. 일시정지한 구간은 제외합니다. 같은 계정을 다른 기기에서도 사용했다면 그 사용량이 포함될 수 있습니다.
 
-![Quotly 라이트·다크 모드의 현황과 Codex·Claude 누적 사용률 차트 예시](media/quotly-macos.png)
-
-| 화면 | 달라진 점 |
+| 궁금한 점 | 확인하는 방법 |
 | --- | --- |
-| 메뉴바 | AI 한도만 보거나, 이름을 줄여 공간을 아끼거나, Mac 상태를 함께 표시할 수 있습니다. |
-| 현황 | 서비스별 게이지를 나란히 배치했습니다. 사용량과 초기화 시각의 글자 크기와 굵기를 구분했습니다. |
-| 상세 차트 | Codex는 이번 주를 진한 실선, 지난주를 옅은 점선으로 표시합니다. Claude는 5시간과 주간 한도를 같은 차트에서 비교합니다. |
-| 모니터링 | CPU, 메모리, 네트워크, 디스크 카드에서 현재 수치와 최근 추이를 같은 위치에서 읽을 수 있습니다. |
+| 언제 가장 많이 썼나요? | **기록 → 히트맵**에서 최근 7일을 3시간 단위로 살펴보세요. 칸을 누르면 해당 시간대로 이동합니다. |
+| 그 시간에 어떤 한도가 줄었나요? | **비교**에서 Codex 주간, Claude 주간과 5시간 한도를 같은 시간축으로 확인하세요. 한도별 백분율은 따로 계산합니다. |
+| 특정 구간만 보고 싶어요. | **추이**에서 드래그로 확대하고 두 손가락으로 좌우로 이동하세요. ⌘Z로 이전 범위에 돌아가고 더블클릭으로 전체를 봅니다. |
+| 오늘 얼마나 더 쓸 수 있나요? | **예측**에서 최근 사용 강도, 초기화까지의 권장 페이스와 예상 소진 시각을 확인하세요. |
+| 중간에 기록이 끊겼나요? | 하단 갱신 상태를 누르거나 **요약 → 신뢰도**에서 누락 구간을 확인하세요. 초기화 전후의 미관측분은 최소 사용량에 포함하지 않습니다. |
 
-라이트 모드와 다크 모드에 같은 배치와 글자 위계를 적용했습니다. 화면과 메뉴바에는 macOS 시스템 글꼴을 사용합니다. 글자가 작게 느껴지면 **설정 → 앱 → 글자 크게 보기**를 켜세요.
+**더 보기 → AI 비용**에서 월별 청구액과 예산을 입력할 수 있습니다. 선택한 로컬 CLI 기록과 입력한 토큰 단가로 계산한 추정치는 청구 합계에서 제외합니다.
 
-### 사용량 조회와 기록 저장의 안정성
+**설정 → 메뉴바**에서 시간당 소모율, 작업 시간, 클릭 조합과 스크롤 조작을 켤 수 있습니다. **설정 → 윈도우**에서는 작은 창 단축키 ⌃⌥⌘M을 설정할 수 있습니다.
 
-같은 서비스의 자동 갱신이 겹칠 때 중복 조회를 막습니다. 사용 기록은 저장됐지만 복구용 사본을 만들지 못한 경우에는 두 결과를 구분해 안내하고, 이후 저장 시 사본 생성을 다시 시도합니다.
+![Quotly 현황과 누적 사용률 차트의 라이트·다크 예시](media/quotly-macos.png)
+
+*위 이미지는 V1.028.000의 화면 예시입니다. 새 분석 화면 일부는 한국어로 표시됩니다.*
 
 ## 설치와 연결
 
-1. [GitHub Releases](https://github.com/scoutkorea-jimmy/usagebar-releases/releases/latest)에서 **Quotly-V1.028.000.zip**을 다운로드합니다. GitHub가 자동으로 제공하는 `Source code` 파일에는 앱이 들어 있지 않습니다.
+1. [GitHub Releases](https://github.com/scoutkorea-jimmy/usagebar-releases/releases/latest)에서 **Quotly-V1.029.000.zip**을 다운로드합니다. GitHub가 자동으로 제공하는 `Source code` 파일에는 앱이 들어 있지 않습니다.
 2. 압축을 풀고 **Quotly.app**을 **응용 프로그램** 폴더로 옮긴 뒤 실행합니다.
 3. 화면 상단 메뉴바에서 Quotly를 누르고 **설정 → 계정**에서 사용할 서비스를 연결합니다.
 4. **현황**에서 **잔여량** 또는 **사용량**을 선택합니다. 이미 설치했다면 **더 보기 → 업데이트**에서 새 버전을 확인할 수 있습니다.
@@ -75,6 +76,8 @@ Apple Silicon Mac · macOS 13 이상 · 한국어 및 영어
 
 ## 데이터와 지원
 
+기본적으로 **유휴 변화 기록**과 **시스템 자원 표본 저장**이 켜져 있습니다. 유휴 중 사용량이 증가하면 관련 앱·CLI 실행 여부를 이 Mac에 기록합니다. 키 입력 내용은 기록하지 않습니다. 시스템 표본은 약 30일간 보관합니다. **설정 → 알림**과 **설정 → 갱신**에서 각각 끌 수 있습니다. 새 스마트 알림은 직접 켜야 합니다.
+
 사용 기록과 저장 장치 표시 순서는 이 Mac에 저장됩니다. Claude 로그인 세션은 WebKit이 유지하고 Codex 인증은 Codex가 관리합니다. **더 보기 → 오류 보고**에서 내용을 먼저 확인한 뒤 직접 전송할 수 있습니다. 문의할 때 비밀번호, 토큰, 계정 식별 정보는 보내지 마세요.
 
 [문의 메일](mailto:scoutkorea@kakao.com) · [Quotly 바로가기](https://jimmypark.net/quotly) · [개발 후원](https://www.paypal.com/ncp/payment/55YEQS4N76GH6)
@@ -85,17 +88,15 @@ Apple Silicon Mac · macOS 13 이상 · 한국어 및 영어
 
 **Check your Codex and Claude quotas, reset times and Mac activity from the menu bar.** Quotly supports Apple Silicon Macs running macOS 13 or later, in Korean and English.
 
-### A new look and more reliable refreshes
+### V1.029.000 · Usage analytics and task tracking
 
-V1.028.000 redesigns the entire interface, from the menu bar to the charts. Light and dark modes share the same layout. Larger figures show how much quota you have left, with reset times underneath. Mac activity cards put each reading and its recent trend in the same place.
+Start a task in Overview. Pause it to exclude a break, then stop to save the result. Other activity on the same account can affect the totals. In History, select a three-hour cell on the seven-day heatmap to compare Codex and Claude. Drag to zoom, swipe to pan and press ⌘Z to return to the previous range. Forecasts use observed usage and reset times. Some new labels are in Korean.
 
-Codex compares cumulative usage at the same point in each weekly cycle. A solid line shows this week and a lighter dashed line shows last week. Missing comparisons stay blank. Claude shows five-hour and weekly usage together, with a break whenever a quota resets.
-
-Quotly prevents overlapping scheduled checks for the same service. If it saves your history but cannot write the recovery copy, it reports that separately and retries the copy on a later save.
+Idle-change logging and local system sampling are enabled by default. Idle events can include which supported apps and CLI tools were running. Quotly does not record keystroke contents. System samples stay on this Mac for about 30 days. Turn these features off in Settings under Alerts and Refresh. Smart alerts and menu bar shortcuts are opt-in. The cost ledger separates manually entered bills from estimates based on selected CLI logs.
 
 ### Get started
 
-1. [Download Quotly-V1.028.000.zip](https://github.com/scoutkorea-jimmy/usagebar-releases/releases/latest), unzip it and move **Quotly.app** to **Applications**. GitHub’s source archives do not contain the app.
+1. [Download Quotly-V1.029.000.zip](https://github.com/scoutkorea-jimmy/usagebar-releases/releases/latest), unzip it and move **Quotly.app** to **Applications**. GitHub’s source archives do not contain the app.
 2. Open Quotly from the menu bar and go to **Settings → Accounts**. Sign in to Claude in the app. Codex requires a supported local executable signed by OpenAI. The quota applies to Codex usage under your subscription. General ChatGPT message counts are unavailable.
 3. Choose **More → Menu bar items** and select **AI limits**, **Compact** or **With system**. Go to **More → Updates** to check for a newer release.
 
